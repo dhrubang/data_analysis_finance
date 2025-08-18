@@ -136,27 +136,5 @@ url = "https://raw.githubusercontent.com/AliPakzad/Data-Analyst-Final-Portfolio-
 - 🔍 Explore clustering techniques to further segment customers  
 - 📅 Analyze temporal trends in purchase behavior using `Dt_Customer` and `Recency`
 
----
-
-## Project Structure
-
-```
-marketing-analytics/
-│
-├── data/
-│   └── marketing_data.csv
-├── notebooks/
-│   └── marketing_analysis.ipynb
-├── src/
-│   └── analysis.py
-├── visualizations/
-│   └── plots/
-├── README.md
-└── requirements.txt
-```
-
-
-
----
 
 *This project demonstrates proficiency in data analysis, statistical testing, data visualization, and deriving actionable business insights from customer data.*
