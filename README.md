@@ -97,23 +97,6 @@ import warnings
 from scipy import stats
 ```
 
-## How to Run
-
-### 1. Install Dependencies
-```bash
-pip install pandas numpy seaborn matplotlib scipy
-```
-
-### 2. Download Dataset
-Obtain the dataset from Kaggle or use the provided URL:
-```python
-url = "https://raw.githubusercontent.com/AliPakzad/Data-Analyst-Final-Portfolio-Project-Marketing-Analytics/main/marketing_data.csv"
-```
-
-### 3. Run the Analysis
-- Execute the provided Python script in a Jupyter Notebook or Python environment
-- Ensure `%matplotlib inline` is enabled for inline visualizations in Jupyter
-
 ## Conclusions and Recommendations
 
 ### 🎯 Strategic Recommendations
